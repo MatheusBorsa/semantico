@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Dev | Arquitetura de Software</title>
+</head>
+<body>
+
+    <main>
+        <article>
+            <header>
+                <h1>O Impacto da Arquitetura Limpa em Projetos Escaláveis</h1>
+                <p>Escrito por: <strong>Marcos Oliveira</strong></p>
+                <p>Publicado em: <time datetime="2026-04-29">29 de abril de 2026</time></p>
+            </header>
+
+            <section id="introducao">
+                <p>
+                    A manutenção de software é um dos maiores custos no ciclo de vida de um produto. 
+                    Neste artigo, exploraremos como a separação de preocupações pode salvar sua equipe do debito técnico precoce.
+                </p>
+            </section>
+
+            <section id="desenvolvimento">
+                <h2>A Regra da Dependência</h2>
+                <p>
+                    O ponto crucial é que as dependências de código devem apontar apenas para dentro, 
+                    em direção às políticas de alto nível (entidades e casos de uso).
+                </p>
+
+                <h2>Implementando desacoplamento</h2>
+                <p>
+                    Ao utilizar interfaces para definir contratos de comunicação entre camadas, 
+                    garantimos que mudanças no banco de dados não afetem a lógica de negócio central.
+                </p>
+            </section>
+
+            <section id="conclusao">
+                <h2>Considerações Finais</h2>
+                <p>
+                    Arquitetura não é sobre o que a aplicação faz, mas sobre como o sistema é estruturado 
+                    para suportar mudanças futuras com o menor esforço possível.
+                </p>
+            </section>
+
+            <footer>
+                <p>Sobre o autor: Desenvolvedor Sênior apaixonado por sistemas distribuídos.</p>
+            </footer>
+        </article>
+
+        <section id="comentarios">
+            <h3>Discussão (2 comentários)</h3>
+            
+            <article>
+                <header>
+                    <strong>Ana Souza</strong> disse em <time datetime="2026-04-29T14:30">há 2 horas</time>:
+                </header>
+                <p>Excelente artigo! A parte sobre inversão de dependência é fundamental para testes unitários.</p>
+            </article>
+
+            <article>
+                <header>
+                    <strong>Carlos Lima</strong> disse em <time datetime="2026-04-29T15:15">há 1 hora</time>:
+                </header>
+                <p>Você recomenda alguma biblioteca específica em Node.js para implementar essa estrutura?</p>
+            </article>
+        </section>
+    </main>
+
+</body>
+</html>
